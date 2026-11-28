@@ -284,6 +284,10 @@ rules:
 # ==================== 独立/特定分流规则 ====================
 # --- 屏蔽农行VPN检测 ---
   - DOMAIN-SUFFIX,msmp.abchina.com.cn,REJECT
+
+# Bing
+- DOMAIN,www.bing.com,Bing
+- DOMAIN,cn.bing.com,Bing
   
 # --- PikPak (屏蔽地区检测/直连下载) ---
   - DOMAIN,access.pikpakdrive.com,REJECT
